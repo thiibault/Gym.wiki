@@ -1,1 +1,0 @@
-https://www.geeksforgeeks.org/create-a-meme-generator-by-using-reactjs/
