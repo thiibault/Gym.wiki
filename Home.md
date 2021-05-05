@@ -3,3 +3,6 @@
 
 ### add login resources :
 - https://www.digitalocean.com/community/tutorials/how-to-add-login-authentication-to-react-applications
+
+### (bonus) create a meme generator using react
+- https://www.geeksforgeeks.org/create-a-meme-generator-by-using-reactjs/
