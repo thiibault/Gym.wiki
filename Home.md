@@ -6,3 +6,6 @@
 
 ### (bonus) create a meme generator using react
 - https://www.geeksforgeeks.org/create-a-meme-generator-by-using-reactjs/
+
+### CD with terraform :
+- https://learn.hashicorp.com/tutorials/terraform/github-actions
