@@ -9,3 +9,6 @@
 
 ### CD with terraform :
 - https://learn.hashicorp.com/tutorials/terraform/github-actions
+
+### terraform CI tutorial :
+- https://learn.hashicorp.com/tutorials/terraform/github-actions
